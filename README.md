@@ -1,0 +1,2 @@
+# Afinador_Guitar
+
